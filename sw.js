@@ -1,5 +1,5 @@
 // 국궁 사법 진단기: 한 번 열면 인터넷 없이도 열리도록 저장
-const CACHE = 'gungdo-v1';
+const CACHE = 'gungdo-v2';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
